@@ -104,6 +104,8 @@
         <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="60" height="60" /></a>
         <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="60" height="60" /></a>
         <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="60" height="60" /></a>
+      <a href="https://www.3ds.com/products/catia/dymola" target="_blank" rel="noreferrer"><img src="https://www.3ds.com/assets/3ds-navigation/3DS-logo.svg" alt="dymola" width="60" height="60" /></a>
+      <a href="https://www.modelon.com/modelon-impact/" target="_blank" rel="noreferrer"><img src="https://www.modelon.com/wp-content/uploads/2023/03/modelon-logo.svg" alt="modelon-impact" width="60" height="60" /></a>
     </p>
 </kbd>
 </table>
