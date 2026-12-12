@@ -105,7 +105,7 @@
         <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="60" height="60" /></a>
         <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="60" height="60" /></a>
       <a href="https://www.3ds.com/products/catia/dymola" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Dymola-005386?style=for-the-badge&logoColor=white" alt="Dymola" height="60"/></a>
-      <a href="https://www.modelon.com/modelon-impact/" target="_blank" rel="noreferrer"><img src="https://www.modelon.com/wp-content/uploads/2023/03/modelon-logo.svg" alt="modelon-impact" width="60" height="60" /></a>
+      <a href="https://www.modelon.com/modelon-impact/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Modelon_Impact-EE7623?style=for-the-badge&logoColor=white" alt="Modelon Impact" height="60"/></a>
     </p>
 </kbd>
 </table>
